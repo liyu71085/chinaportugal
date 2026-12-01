@@ -1,301 +1,338 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#ffffff">
-  <title data-i18n="siteTitle">中葡文明交流互鉴合作研究中心</title>
-  <meta name="description" content="中国人民大学—科英布拉大学中葡文明交流互鉴合作研究中心">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Noto+Serif+SC:wght@300;400;600&family=Noto+Sans+SC:wght@300;400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>China–Portugal Joint Research Center · RUC × UC</title>
+<meta name="description" content="A joint academic platform of Renmin University of China and the University of Coimbra — research, education, dialogue and cooperation across China, Portugal and the Lusophone world.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400;1,8..60,600&family=Inter:wght@400;500;600;700&family=Noto+Serif+SC:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23F6F2EA'/%3E%3Cpath d='M4 22C10 10 16 26 28 8' stroke='%23A6192E' stroke-width='2.5' fill='none'/%3E%3Cpath d='M4 26C12 16 18 28 28 14' stroke='%231E5B45' stroke-width='2.5' fill='none'/%3E%3C/svg%3E">
 </head>
-<body>
+<body data-page="home" data-titlekey="meta.title.home">
 
-  <header class="nav" id="nav">
-    <a href="#top" class="logo" aria-label="Home">
-      <span class="logo-flags">
-        <img class="logo-flag" src="assets/flag-cn.svg" alt="中国国旗" width="33" height="22">
-        <span class="logo-cross" aria-hidden="true">×</span>
-        <img class="logo-flag" src="assets/flag-pt.svg" alt="葡萄牙国旗" width="33" height="22">
-      </span>
-      <span class="logo-text">
-        <span data-i18n="logoLine1">中葡文明交流互鉴</span>
-        <span class="logo-sub">SINO · PORTUGUESE CENTER</span>
-      </span>
-    </a>
-
-    <nav class="nav-menu" id="navMenu">
-      <a href="#about" class="nav-link" data-i18n="navAbout">中心简介</a>
-      <a href="#directors" class="nav-link" data-i18n="navDirectors">中心主任</a>
-      <a href="#research" class="nav-link" data-i18n="navResearch">研究项目</a>
-      <a href="#events" class="nav-link" data-i18n="navEvents">活动报道</a>
-      <div class="lang-switcher">
-        <button class="lang-btn active" data-lang="zh">中</button>
-        <span>|</span>
-        <button class="lang-btn" data-lang="en">EN</button>
-        <span>|</span>
-        <button class="lang-btn" data-lang="pt">PT</button>
-      </div>
-    </nav>
-
-    <a href="#contact" class="btn-pill btn-pill-sm nav-cta" data-i18n="navContact">联系我们</a>
-
-    <button class="menu-toggle" id="menuToggle" aria-label="Menu">
-      <span></span><span></span>
-    </button>
-  </header>
-
-  <main>
-    <section class="hero" id="top">
-      <div class="hero-media">
-        <img src="assets/armillary-transparent.webp" alt="" class="hero-img">
-      </div>
-      <div class="hero-shade"></div>
-
-      <div class="hero-content">
-        <p class="eyebrow" data-i18n="heroEyebrow">中国人民大学 × 科英布拉大学</p>
-        <h1 class="hero-title">
-          <span class="hl"><span data-i18n="heroLine1">中葡文明</span></span>
-          <span class="hl gold"><span data-i18n="heroLine2">交流互鉴</span></span>
-          <span class="hl"><span data-i18n="heroLine3">合作研究中心</span></span>
-        </h1>
-        <p class="hero-sub" data-i18n="heroSub">Centro de Cooperação China-Portugal para o Intercâmbio e Aprendizagem Mútua entre Civilizações</p>
-        <a href="#explore" class="btn-pill" data-i18n="heroCta">探索中心</a>
-      </div>
-
-      <a href="#explore" class="scroll-cue" aria-label="Scroll">
-        <span class="scroll-cue-label">SCROLL</span>
-        <svg width="18" height="40" viewBox="0 0 18 40" fill="none"><path d="M9 0v38M1 30l8 8 8-8" stroke="currentColor" stroke-width="1.2"/></svg>
+<header class="site-head">
+  <div class="wrap">
+    <div class="topbar">
+      <a class="brandlink" href="index.html">
+        <img class="brand-emblem" src="assets/ruc-emblem.png" alt="" aria-hidden="true">
+        <span class="brand-ruc" data-i18n="brand.ruc">Renmin University<br>of China</span>
+        <span class="brand-x"></span>
+        <svg class="stamp" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="30" ry="28.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="32" cy="32" rx="25.5" ry="24" fill="none" stroke="currentColor" stroke-width="1" opacity=".65"/><circle cx="4.3" cy="32" r="1.2" fill="currentColor"/><circle cx="59.7" cy="32" r="1.2" fill="currentColor"/><text x="32" y="37" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="15" font-weight="700" fill="currentColor">1290</text><text x="32" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="1.6" fill="currentColor" opacity=".85">COIMBRA</text></svg>
+        <span class="brand-uc" data-i18n="brand.uc">University<br>of Coimbra</span>
       </a>
-    </section>
-
-    <section class="collage" id="explore">
-      <div class="collage-sticky">
-        <h2 class="collage-headline">
-          <span class="cl gold" data-i18n="collage1">以文明之名</span>
-          <span class="cl" data-i18n="collage2">跨越山海</span>
-          <span class="cl gold" data-i18n="collage3">交流互鉴</span>
-          <span class="cl" data-i18n="collage4">美美与共</span>
-        </h2>
-      </div>
-
-      <div class="collage-cards">
-        <a href="#about" class="c-card c1" data-speed="-0.18">
-          <div class="c-img"><img src="assets/ink-landscape.jpg" alt=""></div>
-          <span class="c-num">01</span>
-          <h3 data-i18n="navAbout">中心简介</h3>
-        </a>
-        <a href="#directors" class="c-card c2" data-speed="0.12">
-          <div class="c-img"><img src="assets/porcelain-vase.jpg" alt=""></div>
-          <span class="c-num">02</span>
-          <h3 data-i18n="navDirectors">中心主任</h3>
-        </a>
-        <a href="#research" class="c-card c3" data-speed="-0.08">
-          <div class="c-img"><img src="assets/azulejo-1.jpg" alt=""></div>
-          <span class="c-num">03</span>
-          <h3 data-i18n="navResearch">研究项目</h3>
-        </a>
-        <a href="#events" class="c-card c4" data-speed="0.2">
-          <div class="c-img"><img src="assets/chart-1571.jpg" alt=""></div>
-          <span class="c-num">04</span>
-          <h3 data-i18n="navEvents">活动报道</h3>
-        </a>
-        <a href="#research" class="c-card c5" data-speed="-0.22">
-          <div class="c-img"><img src="assets/ocean.jpg" alt=""></div>
-          <span class="c-num">05</span>
-          <h3 data-i18n="cardOcean">蓝色经济</h3>
-        </a>
-        <a href="#events" class="c-card c6" data-speed="0.1">
-          <div class="c-img"><img src="assets/azulejo-2.jpg" alt=""></div>
-          <span class="c-num">06</span>
-          <h3 data-i18n="cardForum">中葡论坛</h3>
-        </a>
-      </div>
-    </section>
-
-    <section class="about curtain" id="about">
-      <div class="about-media">
-        <img src="assets/ink-landscape.jpg" alt="" data-parallax="0.12">
-      </div>
-      <div class="about-content">
-        <p class="label"><span class="dot"></span><span data-i18n="aboutLabel">01 / 中心简介</span></p>
-        <h2 class="display reveal" data-i18n="aboutTitle">在对话中，彼此照见</h2>
-        <p class="lead reveal" data-i18n="aboutBody1">2026 年 4 月 8 日，中国人民大学与葡萄牙科英布拉大学在科英布拉共同成立中葡文明交流互鉴合作研究中心，中心依托中国人民大学艺术学院建设。</p>
-        <p class="body reveal" data-i18n="aboutBody2">中心致力于建成中葡文明交流互鉴高水平研究平台、服务国家对葡语国家合作与“一带一路”建设的重要智库平台，以及“北京—澳门—科英布拉”三方高端人文交流平台和中葡青年人才培养基地。</p>
-        <div class="stats reveal">
-          <div class="stat"><span class="stat-num">2026</span><span class="stat-label" data-i18n="statFounded">成立于科英布拉</span></div>
-          <div class="stat"><span class="stat-num">3</span><span class="stat-label" data-i18n="statCities">北京 · 澳门 · 科英布拉</span></div>
-          <div class="stat"><span class="stat-num">4</span><span class="stat-label" data-i18n="statFields">核心研究方向</span></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="directors" id="directors">
-      <div class="section-head">
-        <p class="label"><span class="dot"></span><span data-i18n="directorsLabel">02 / 中心主任</span></p>
-        <h2 class="display reveal" data-i18n="directorsTitle">双主任 · 双中心</h2>
-      </div>
-      <div class="director-grid">
-        <article class="director reveal">
-          <div class="director-img"><img src="assets/porcelain-vase.jpg" alt=""></div>
-          <p class="director-side">CHINA</p>
-          <h3 class="director-name" data-i18n="directorCnName">中方主任</h3>
-          <p class="director-org" data-i18n="directorCnOrg">中国人民大学</p>
-          <p class="director-desc" data-i18n="directorCnDesc">负责中心整体战略规划、中方研究团队建设与国内学术资源统筹。</p>
-        </article>
-        <div class="director-divider" aria-hidden="true"><span></span><i>×</i><span></span></div>
-        <article class="director reveal">
-          <div class="director-img"><img src="assets/azulejo-2.jpg" alt=""></div>
-          <p class="director-side">PORTUGAL</p>
-          <h3 class="director-name" data-i18n="directorPtName">葡方主任</h3>
-          <p class="director-org" data-i18n="directorPtOrg">科英布拉大学</p>
-          <p class="director-desc" data-i18n="directorPtDesc">负责葡方学术网络、欧洲及葡语国家合作事务与联合研究推进。</p>
-        </article>
-      </div>
-    </section>
-
-    <section class="research" id="research">
-      <div class="section-head">
-        <p class="label"><span class="dot"></span><span data-i18n="researchLabel">03 / 研究团队与项目</span></p>
-        <h2 class="display reveal" data-i18n="researchTitle">四个方向，一条航线</h2>
-      </div>
-
-      <article class="project">
-        <div class="media"><div class="media-inner"><img src="assets/azulejo-1.jpg" alt="" data-parallax="0.15"></div></div>
-        <div class="project-text">
-          <span class="project-num">01</span>
-          <h3 class="project-title reveal" data-i18n="r1Title">葡语国家数字人文与艺术合作</h3>
-          <p class="project-sub">Digital Humanities &amp; Arts in Lusophone Countries</p>
-          <p class="body reveal" data-i18n="r1Desc">以数字技术整理与阐释中葡艺术遗产，推动影像、视觉艺术与设计领域的联合研究与创作。</p>
-        </div>
-      </article>
-
-      <article class="project reverse">
-        <div class="media"><div class="media-inner"><img src="assets/ocean.jpg" alt="" data-parallax="0.15"></div></div>
-        <div class="project-text">
-          <span class="project-num">02</span>
-          <h3 class="project-title reveal" data-i18n="r2Title">中葡蓝色经济与海洋合作</h3>
-          <p class="project-sub">Blue Economy &amp; Maritime Cooperation</p>
-          <p class="body reveal" data-i18n="r2Desc">立足海洋文明的共同经验，研究海洋治理、港口合作与可持续发展的中葡路径。</p>
-        </div>
-      </article>
-
-      <article class="project">
-        <div class="media"><div class="media-inner"><img src="assets/chart-1571.jpg" alt="" data-parallax="0.15"></div></div>
-        <div class="project-text">
-          <span class="project-num">03</span>
-          <h3 class="project-title reveal" data-i18n="r3Title">涉外法治与区域治理合作</h3>
-          <p class="project-sub">Foreign-related Rule of Law &amp; Regional Governance</p>
-          <p class="body reveal" data-i18n="r3Desc">聚焦中国与葡语国家合作中的法治议题，服务区域治理与国际交流机制建设。</p>
-        </div>
-      </article>
-
-      <article class="project reverse">
-        <div class="media"><div class="media-inner"><img src="assets/porcelain-2.jpg" alt="" data-parallax="0.15"></div></div>
-        <div class="project-text">
-          <span class="project-num">04</span>
-          <h3 class="project-title reveal" data-i18n="r4Title">文化遗产保护合作</h3>
-          <p class="project-sub">Cultural Heritage Conservation</p>
-          <p class="body reveal" data-i18n="r4Desc">围绕外销瓷、瓷板画、岩画等跨文明遗产，开展保护、修复与比较研究。</p>
-        </div>
-      </article>
-    </section>
-
-    <div class="marquee" aria-hidden="true">
-      <div class="marquee-track">
-        <span>北京</span><i>✦</i><span class="outline">MACAU</span><i>✦</i><span>COIMBRA</span><i>✦</i><span class="outline">中国</span><i>✦</i><span>PORTUGAL</span><i>✦</i><span class="outline">澳门</span><i>✦</i><span>科英布拉</span><i>✦</i><span class="outline">LISBOA</span><i>✦</i><span>北京</span><i>✦</i><span class="outline">MACAU</span><i>✦</i><span>COIMBRA</span><i>✦</i>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="en">EN</button><span class="sep">/</span>
+        <button data-lang="pt">PT</button><span class="sep">/</span>
+        <button data-lang="zh">中文</button>
       </div>
     </div>
+    <div class="navrow">
+      <a class="mbrand" href="index.html" aria-label="RUC × UC — Home"><img class="brand-emblem" src="assets/ruc-emblem.png" alt="" aria-hidden="true"><svg class="stamp" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="30" ry="28.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="32" cy="32" rx="25.5" ry="24" fill="none" stroke="currentColor" stroke-width="1" opacity=".65"/><circle cx="4.3" cy="32" r="1.2" fill="currentColor"/><circle cx="59.7" cy="32" r="1.2" fill="currentColor"/><text x="32" y="37" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="15" font-weight="700" fill="currentColor">1290</text><text x="32" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="1.6" fill="currentColor" opacity=".85">COIMBRA</text></svg></a>
+      <nav class="mainnav" aria-label="Main navigation">
+        <a href="index.html" data-nav="home" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-nav="about" data-i18n="nav.about">About Us</a>
+        <a href="research.html" data-nav="research" data-i18n="nav.research">Research</a>
+        <a href="education.html" data-nav="education" data-i18n="nav.education">Education and Academic Exchange</a>
+        <a href="news.html" data-nav="news" data-i18n="nav.news">News and Publications</a>
+        <a href="contact.html" data-nav="contact" data-i18n="nav.contact">Partnerships and Contact</a>
+      </nav>
+      <a class="nav-cta" href="contact.html#contact" data-i18n="duo2.link">Get in touch</a>
+      <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<div class="mobile-panel">
+  <a class="mlink" href="index.html" data-nav="home" data-i18n="nav.home">Home</a>
+  <a class="mlink" href="about.html" data-nav="about" data-i18n="nav.about">About Us</a>
+  <a class="mlink" href="research.html" data-nav="research" data-i18n="nav.research">Research</a>
+  <a class="mlink" href="education.html" data-nav="education" data-i18n="nav.education">Education and Academic Exchange</a>
+  <a class="mlink" href="news.html" data-nav="news" data-i18n="nav.news">News and Publications</a>
+  <a class="mlink" href="contact.html" data-nav="contact" data-i18n="nav.contact">Partnerships and Contact</a>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="en">EN</button><span class="sep">/</span>
+    <button data-lang="pt">PT</button><span class="sep">/</span>
+    <button data-lang="zh">中文</button>
+  </div>
+</div>
 
-    <section class="events" id="events">
-      <div class="section-head center">
-        <p class="label"><span class="dot"></span><span data-i18n="eventsLabel">04 / 活动报道</span></p>
-        <h2 class="display reveal" data-i18n="eventsTitle">近期活动</h2>
+<main>
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-art" data-wave="hero" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="hero-copy">
+        <div class="hero-flag rv">
+          <span class="bar r"></span><span class="bar g"></span>
+          <span class="est" data-i18n="hero.est">Established 2026 · Beijing — Coimbra</span>
+        </div>
+        <h1 class="rv" style="--d:.08s" data-i18n="hero.title">China–Portugal<br>Joint Research Center</h1>
+        <p class="sub rv" style="--d:.16s" data-i18n="hero.sub">Exchanges and Mutual Learning between Civilizations</p>
+        <div class="kw rv" style="--d:.24s">
+          <span data-i18n="hero.kw1">Research</span>
+          <span data-i18n="hero.kw2">Education</span>
+          <span data-i18n="hero.kw3">Dialogue</span>
+          <span data-i18n="hero.kw4">Cooperation</span>
+        </div>
+        <div class="actions rv" style="--d:.32s">
+          <a class="btn btn-r" href="research.html"><span data-i18n="hero.btn1">Explore Research</span><span class="arr">→</span></a>
+          <a class="btn btn-g" href="about.html"><span data-i18n="hero.btn2">About the Center</span></a>
+        </div>
       </div>
-      <div class="event-grid">
-        <article class="event reveal">
-          <div class="event-img"><img src="assets/ink-landscape.jpg" alt=""></div>
-          <div class="event-marks">◆ ◆ ◆</div>
-          <p class="event-date">2026.06.09</p>
-          <p class="event-quote" data-i18n="e1Desc">六位中葡学者围绕影像艺术、岩画、热带主义、文学经典、思想史与语言文化，展开跨文明对话。</p>
-          <h3 class="event-title" data-i18n="e1Title">“中葡文明交流与互鉴”学术研讨会</h3>
-          <p class="event-place" data-i18n="e1Place">中国人民大学艺术学院 530</p>
-        </article>
-        <article class="event reveal">
-          <div class="event-img"><img src="assets/armillary-transparent.webp" alt=""></div>
-          <div class="event-marks">◆ ◆ ◆</div>
-          <p class="event-date">2026.04.08</p>
-          <p class="event-quote" data-i18n="e2Desc">中国人民大学与科英布拉大学在科英布拉共同成立中葡文明交流互鉴合作研究中心。</p>
-          <h3 class="event-title" data-i18n="e2Title">中心在科英布拉成立</h3>
-          <p class="event-place" data-i18n="e2Place">科英布拉 · 葡萄牙</p>
-        </article>
-        <article class="event reveal">
-          <div class="event-img"><img src="assets/azulejo-1.jpg" alt=""></div>
-          <div class="event-marks">◆ ◆ ◆</div>
-          <p class="event-date" data-i18n="e3Date">即将推出</p>
-          <p class="event-quote" data-i18n="e3Desc">中葡文明研究论坛、中葡艺术节、中葡青年领袖营——中心标志性品牌活动陆续启动。</p>
-          <h3 class="event-title" data-i18n="e3Title">中心品牌活动</h3>
-          <p class="event-place" data-i18n="e3Place">北京 · 澳门 · 科英布拉</p>
-        </article>
-      </div>
-      <div class="center-cta">
-        <a href="http://io.ruc.edu.cn/jwjg/xlzwwmzx/index.htm" target="_blank" rel="noopener" class="btn-pill" data-i18n="eventsMore">查看全部报道</a>
-      </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="contact" id="contact">
-      <div class="contact-bg"><img src="assets/chart-1571.jpg" alt="" data-parallax="0.2"></div>
-      <div class="contact-inner">
-        <p class="label"><span class="dot"></span><span data-i18n="contactLabel">05 / 联系我们</span></p>
-        <h2 class="contact-title reveal">
-          <span data-i18n="contactLine1">携手对话</span>
-          <span class="gold" data-i18n="contactLine2">共鉴文明</span>
-        </h2>
-        <div class="contact-cols reveal">
-          <div>
-            <p class="contact-city">BEIJING</p>
-            <p data-i18n="contactCn1">中国人民大学艺术学院</p>
-            <p data-i18n="contactCn2">北京市海淀区中关村大街 59 号</p>
+  <!-- ================= MISSION ================= -->
+  <section class="section" id="mission">
+    <div class="wrap">
+      <div class="eyebrow rv" data-i18n="mission.eyebrow">Our Mission</div>
+      <h2 class="sec-title rv" style="--d:.06s" data-i18n="mission.title">Connecting civilizations through knowledge</h2>
+      <p class="sec-lede rv" style="--d:.12s" data-i18n="mission.lede">A joint academic platform fostering interdisciplinary research, educational exchange and dialogue across China, Portugal and the Portuguese-speaking world — grounded in Beijing and Coimbra, connected through Macao.</p>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><i class="r"></i><i class="g"></i></div>
+
+  <!-- ================= RESEARCH ================= -->
+  <section class="section" id="research">
+    <div class="wrap">
+      <div class="eyebrow au rv" data-i18n="ra.eyebrow">Research Areas</div>
+      <h2 class="sec-title rv" style="--d:.06s" data-i18n="ra.title">Four parallel directions</h2>
+      <div class="rc-grid">
+        <a class="rc-card rv" data-c="r" href="research.html#ra1" style="--d:.05s">
+          <div class="rc-top">
+            <span class="rc-num">01</span>
+            <svg class="rc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="12" height="12" rx="1"/><rect x="9" y="9" width="12" height="12" rx="1"/></svg>
           </div>
-          <div>
-            <p class="contact-city">COIMBRA</p>
-            <p data-i18n="contactPt1">科英布拉大学</p>
-            <p data-i18n="contactPt2">葡萄牙 · 科英布拉</p>
+          <h3 data-i18n="ra1.title">Digital Humanities and Arts</h3>
+          <p data-i18n="ra1.desc">Digital humanities, AI and the arts, and cross-cultural digital communication in the Lusophone world.</p>
+          <div class="rc-rule"></div>
+          <div class="rc-wave" data-wave="mini-r" aria-hidden="true"></div>
+          <span class="rc-more" data-i18n="rc.more">Learn more</span>
+        </a>
+        <a class="rc-card rv" data-c="g" href="research.html#ra2" style="--d:.12s">
+          <div class="rc-top">
+            <span class="rc-num">02</span>
+            <svg class="rc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M2 7.5c3-3 6 3 10 0s7-3 10 0"/><path d="M2 12.5c3-3 6 3 10 0s7-3 10 0"/><path d="M2 17.5c3-3 6 3 10 0s7-3 10 0"/></svg>
           </div>
+          <h3 data-i18n="ra2.title">Blue Economy</h3>
+          <p data-i18n="ra2.desc">Ocean economy, marine governance and sustainable cooperation with Portuguese-speaking countries.</p>
+          <div class="rc-rule"></div>
+          <div class="rc-wave" data-wave="mini-g" aria-hidden="true"></div>
+          <span class="rc-more" data-i18n="rc.more">Learn more</span>
+        </a>
+        <a class="rc-card rv" data-c="au" href="research.html#ra3" style="--d:.19s">
+          <div class="rc-top">
+            <span class="rc-num">03</span>
+            <svg class="rc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 21h20"/><path d="M3 21v-8a3 3 0 0 1 6 0v8"/><path d="M9 21v-8a3 3 0 0 1 6 0v8"/><path d="M15 21v-8a3 3 0 0 1 6 0v8"/><path d="M2 9l10-6 10 6"/></svg>
+          </div>
+          <h3 data-i18n="ra3.title">Cultural Heritage</h3>
+          <p data-i18n="ra3.desc">Tangible and intangible heritage, conservation, revitalization and digital preservation.</p>
+          <div class="rc-rule"></div>
+          <div class="rc-wave" data-wave="mini-au" aria-hidden="true"></div>
+          <span class="rc-more" data-i18n="rc.more">Learn more</span>
+        </a>
+        <a class="rc-card rv" data-c="r" href="research.html#ra4" style="--d:.26s">
+          <div class="rc-top">
+            <span class="rc-num">04</span>
+            <svg class="rc-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v18"/><path d="M8 21h8"/><path d="M5 7h14"/><path d="M7 7l-3 7a3.2 3.2 0 0 0 6 0L7 7z"/><path d="M17 7l-3 7a3.2 3.2 0 0 0 6 0l-3-7z"/></svg>
+          </div>
+          <h3 data-i18n="ra4.title">Foreign-related Rule of Law</h3>
+          <p data-i18n="ra4.desc">Comparative law, international legal cooperation and cross-border commercial rules.</p>
+          <div class="rc-rule"></div>
+          <div class="rc-wave" data-wave="mini-r" aria-hidden="true"></div>
+          <span class="rc-more" data-i18n="rc.more">Learn more</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION BAND ================= -->
+  <section class="section tint" id="education">
+    <div class="wrap">
+      <div class="edu-band rv">
+        <div class="edu-left">
+          <div class="arc" data-wave="edu-arc" aria-hidden="true"></div>
+          <h2 data-i18n="edu.title">Education and<br>Academic Exchange</h2>
+          <div class="rule"></div>
+          <p class="tag" data-i18n="edu.tag">Connecting people, sharing knowledge.</p>
+        </div>
+        <div class="edu-right">
+          <ul class="edu-list">
+            <li><a href="education.html#student-exchange"><span data-i18n="edu.i1">Student Exchange</span><span class="go">›</span></a></li>
+            <li><a href="education.html#faculty-exchange"><span data-i18n="edu.i2">Faculty and Scholar Exchange</span><span class="go">›</span></a></li>
+            <li><a href="education.html#joint-training"><span data-i18n="edu.i3">Joint Education and Training</span><span class="go">›</span></a></li>
+            <li><a href="education.html#programmes"><span data-i18n="edu.i4">Academic Programmes</span><span class="go">›</span></a></li>
+            <li><a href="education.html#study-at-ruc"><span data-i18n="edu.i5">Study at RUC</span><span class="go">›</span></a></li>
+          </ul>
+          <div class="corner" data-wave="fan-g" aria-hidden="true"></div>
         </div>
       </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="footer-top">
-      <a href="#top" class="logo">
-        <span class="logo-flags">
-          <img class="logo-flag" src="assets/flag-cn.svg" alt="中国国旗" width="33" height="22">
-          <span class="logo-cross" aria-hidden="true">×</span>
-          <img class="logo-flag" src="assets/flag-pt.svg" alt="葡萄牙国旗" width="33" height="22">
-        </span>
-        <span class="logo-text">
-          <span data-i18n="logoLine1">中葡文明交流互鉴</span>
-          <span class="logo-sub">SINO · PORTUGUESE CENTER</span>
-        </span>
-      </a>
-      <p class="cities"><span>北京 BEIJING</span> | <span>澳门 MACAU</span> | <span>科英布拉 COIMBRA</span> | <span>里斯本 LISBOA</span></p>
     </div>
-    <div class="footer-bottom">
-      <p>© 2026 <span data-i18n="footerName">中国人民大学—科英布拉大学中葡文明交流互鉴合作研究中心</span></p>
-      <p class="credits">
-        <span data-i18n="credits">图片来源 Wikimedia Commons：</span>
-        Armillary sphere © Rama, CC BY-SA 3.0 FR (background removed) ·
-        Lisbon Tiles © Scott Edmunds, CC BY 2.0 ·
-        Módulo de Azulejos, CC BY 2.0 ·
-        Guo Xi “Early Spring”, Fernão Vaz Dourado 1571, The Met Open Access (CC0), Tichnor Brothers — Public Domain
-      </p>
-    </div>
-  </footer>
+  </section>
 
-  <script src="js/main.js"></script>
+  <!-- ================= CAMPUSES ================= -->
+  <section class="section" id="campuses">
+    <div class="wrap">
+      <div class="eyebrow rv" data-i18n="camp.eyebrow">The Host Campuses</div>
+      <h2 class="sec-title rv" style="--d:.06s" data-i18n="camp.title">Two campuses, one dialogue</h2>
+      <p class="sec-lede rv" style="--d:.12s" data-i18n="camp.lede">From the motto stone in Beijing to the Joanine Library in Coimbra — the Center lives in two historic seats of learning, five centuries apart in founding, side by side in purpose.</p>
+      <div class="campus-grid">
+        <figure class="campus-card r rv" style="--d:.08s">
+          <div class="campus-ph">
+            <img class="main" src="assets/ruc-campus.jpg" alt="Mingde buildings of Renmin University of China with the red flag sculpture in the plaza." data-i18n-alt="camp.r.alt">
+            <img class="inset" src="assets/ruc-stone.jpg" alt="The motto stone carved with “Seek Truth from Facts” in red calligraphy." data-i18n-alt="camp.r.inset">
+            <span class="campus-tag" data-i18n="camp.r.tag">Host · Beijing</span>
+          </div>
+          <figcaption>
+            <div class="cap-head">
+              <img class="cap-emblem" src="assets/ruc-emblem.png" alt="" aria-hidden="true">
+              <span class="cap-name" data-i18n="ruc.name">Renmin University of China</span>
+              <span class="cap-year">1937</span>
+            </div>
+            <div class="cap-motto" data-i18n="camp.r.motto">“Seek Truth from Facts” · 实事求是</div>
+            <p data-i18n="camp.r.line">Founded 1937 in Yan'an, RUC is a national “Double First-Class” university renowned for humanities and social sciences; the Center's Beijing seat rests in its School of Arts.</p>
+            <span class="cap-cap" data-i18n="camp.r.cap">Mingde buildings and the “Seek Truth from Facts” motto stone — Zhongguancun campus, Beijing.</span>
+          </figcaption>
+        </figure>
+        <figure class="campus-card g rv" style="--d:.16s">
+          <div class="campus-ph">
+            <img class="main" src="assets/uc-campus.jpg" alt="Baroque facade of the Joanine Library and the clock tower of the University of Coimbra." data-i18n-alt="camp.g.alt">
+            <img class="inset" src="assets/uc-detail.jpg" alt="Baroque portal of the Joanine Library, Coimbra." data-i18n-alt="camp.g.inset">
+            <span class="campus-tag" data-i18n="camp.g.tag">Co-host · Coimbra</span>
+          </div>
+          <figcaption>
+            <div class="cap-head">
+              <svg class="stamp" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="30" ry="28.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="32" cy="32" rx="25.5" ry="24" fill="none" stroke="currentColor" stroke-width="1" opacity=".65"/><circle cx="4.3" cy="32" r="1.2" fill="currentColor"/><circle cx="59.7" cy="32" r="1.2" fill="currentColor"/><text x="32" y="37" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="15" font-weight="700" fill="currentColor">1290</text><text x="32" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="1.6" fill="currentColor" opacity=".85">COIMBRA</text></svg>
+              <span class="cap-name" data-i18n="uc.name">University of Coimbra</span>
+              <span class="cap-year">1290</span>
+            </div>
+            <div class="cap-motto" data-i18n="camp.g.motto">Since 1290 · Portugal's oldest university</div>
+            <p data-i18n="camp.g.line">The University of Coimbra's Alta and Sofia campus is inscribed on the UNESCO World Heritage List; the Center's Coimbra seat joins its five-century tradition of exchange.</p>
+            <span class="cap-cap" data-i18n="camp.g.cap">The Joanine Library and clock tower — Alta campus, Coimbra.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="divider" aria-hidden="true"><i class="r"></i><i class="g"></i></div>
+
+  <!-- ================= NEWS ================= -->
+  <section class="section" id="news">
+    <div class="wrap">
+      <div class="eyebrow rv" data-i18n="news.eyebrow">Latest</div>
+      <h2 class="sec-title rv" style="--d:.06s" data-i18n="news.title">News and Publications</h2>
+      <div class="news-grid">
+        <a class="news-card rv" href="news.html#a1" style="--d:.05s">
+          <div class="news-meta"><span class="chip r" data-i18n="chip.news">Center News</span><span class="news-date">2026.04.08</span></div>
+          <h3 data-i18n="hn1.title">Center inaugurated in Coimbra</h3>
+          <p data-i18n="hn1.sum">RUC and the University of Coimbra jointly established the Center in Coimbra on 8 April 2026.</p>
+          <span class="news-link"><span data-i18n="rc.more">Learn more</span><span class="arr">→</span></span>
+        </a>
+        <a class="news-card g rv" href="news.html#a2" style="--d:.12s">
+          <div class="news-meta"><span class="chip g" data-i18n="chip.event">Academic Event</span><span class="news-date">2026.06.09</span></div>
+          <h3 data-i18n="hn2.title">Seminar: Exchanges and Mutual Learning between Chinese and Portuguese Civilizations</h3>
+          <p data-i18n="hn2.sum">Six scholars in dialogue at the School of Arts, RUC — 9 June 2026, with the University of Coimbra.</p>
+          <span class="news-link"><span data-i18n="rc.more">Learn more</span><span class="arr">→</span></span>
+        </a>
+        <a class="news-card rv" href="education.html#study-at-ruc" style="--d:.19s">
+          <div class="news-meta"><span class="chip au" data-i18n="chip.open">Open for Application</span><span class="news-date">2027.01.15</span></div>
+          <h3 data-i18n="hn3.title">2027 CSC Type B scholarship call</h3>
+          <p data-i18n="hn3.sum">High-level Postgraduate Program: apply via the RUC system before 15 January 2027, 17:00 (Beijing time).</p>
+          <span class="news-link"><span data-i18n="rc.more">Learn more</span><span class="arr">→</span></span>
+        </a>
+      </div>
+
+      <div class="duo">
+        <a class="duo-card rv" href="news.html">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M8 3v4M16 3v4"/><path d="M8 14h.01M12 14h.01M16 14h.01M8 17.5h.01M12 17.5h.01"/></svg>
+          <span class="vline"></span>
+          <div>
+            <h3 data-i18n="duo1.title">News and Publications</h3>
+            <p data-i18n="duo1.desc">Research updates, academic events and publications.</p>
+            <span class="news-link"><span data-i18n="duo1.link">Browse all</span><span class="arr">→</span></span>
+          </div>
+          <div class="corner" data-wave="fan-r" aria-hidden="true"></div>
+        </a>
+        <a class="duo-card g rv" href="contact.html" style="--d:.1s">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a14.5 14.5 0 0 1 0 18a14.5 14.5 0 0 1 0-18"/></svg>
+          <span class="vline"></span>
+          <div>
+            <h3 data-i18n="duo2.title">Partnerships and Contact</h3>
+            <p data-i18n="duo2.desc">Institutional cooperation and academic networks.</p>
+            <span class="news-link"><span data-i18n="duo2.link">Get in touch</span><span class="arr">→</span></span>
+          </div>
+          <div class="corner" data-wave="fan-g" aria-hidden="true"></div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-foot">
+  <div class="foot-wave" data-wave="foot" aria-hidden="true"></div>
+  <div class="wrap foot-main">
+    <div class="foot-brand">
+      <div class="names">
+        <img class="foot-emblem" src="assets/ruc-emblem-white.png" alt="" aria-hidden="true">
+        <span data-i18n="ruc.name">Renmin University of China</span>
+        <span class="x">×</span>
+        <svg class="stamp w" viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="32" cy="32" rx="30" ry="28.5" fill="none" stroke="currentColor" stroke-width="2"/><ellipse cx="32" cy="32" rx="25.5" ry="24" fill="none" stroke="currentColor" stroke-width="1" opacity=".65"/><circle cx="4.3" cy="32" r="1.2" fill="currentColor"/><circle cx="59.7" cy="32" r="1.2" fill="currentColor"/><text x="32" y="37" text-anchor="middle" font-family="Source Serif 4, Georgia, serif" font-size="15" font-weight="700" fill="currentColor">1290</text><text x="32" y="47" text-anchor="middle" font-family="Inter, sans-serif" font-size="6" letter-spacing="1.6" fill="currentColor" opacity=".85">COIMBRA</text></svg>
+        <span data-i18n="uc.name">University of Coimbra</span>
+      </div>
+    </div>
+    <div class="foot-cities" data-i18n="foot.cities">Beijing · Coimbra · Macao · Lusophone World</div>
+    <div class="foot-cols">
+      <div>
+        <h4 data-i18n="nav.about">About Us</h4>
+        <p data-i18n="foot.blurb">A joint academic platform of Renmin University of China and the University of Coimbra.</p>
+      </div>
+      <div>
+        <h4 data-i18n="foot.nav">Navigate</h4>
+        <ul>
+          <li><a href="about.html" data-i18n="nav.about">About Us</a></li>
+          <li><a href="research.html" data-i18n="nav.research">Research</a></li>
+          <li><a href="education.html" data-i18n="nav.education">Education and Academic Exchange</a></li>
+          <li><a href="news.html" data-i18n="nav.news">News and Publications</a></li>
+          <li><a href="contact.html" data-i18n="nav.contact">Partnerships and Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot.res">Research Areas</h4>
+        <ul>
+          <li><a href="research.html#ra1" data-i18n="ra1.title">Digital Humanities and Arts</a></li>
+          <li><a href="research.html#ra2" data-i18n="ra2.title">Blue Economy</a></li>
+          <li><a href="research.html#ra3" data-i18n="ra3.title">Cultural Heritage</a></li>
+          <li><a href="research.html#ra4" data-i18n="ra4.title">Foreign-related Rule of Law</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="foot.official">Official Entrances</h4>
+        <ul>
+          <li><a href="https://www.ruc.edu.cn" target="_blank" rel="noopener" data-i18n="ruc.name">Renmin University of China</a></li>
+          <li><a href="https://www.uc.pt" target="_blank" rel="noopener" data-i18n="uc.name">University of Coimbra</a></li>
+          <li><a href="http://io.ruc.edu.cn/jwjg/xlzwwmzx/zxdt/zgyptyzx/index.htm" target="_blank" rel="noopener" data-i18n="foot.io">RUC International Office — Center news</a></li>
+          <li><a href="http://iso.ruc.edu.cn/sqlx/bkszwsk/index.htm" target="_blank" rel="noopener" data-i18n="foot.iso">RUC International Students Office</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-base">
+      <span>© <span data-year>2026</span> <span data-i18n="foot.rights">Renmin University of China × University of Coimbra.</span></span>
+      <span data-i18n="foot.note">Emblems and formal brand assets are used subject to both universities' approval.</span>
+      <div class="langs" role="group" aria-label="Language">
+        <button data-lang="en">EN</button><span class="sep">/</span>
+        <button data-lang="pt">PT</button><span class="sep">/</span>
+        <button data-lang="zh">中文</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/i18n.js"></script>
+<script src="js/main.js"></script>
 </body>
 </html>

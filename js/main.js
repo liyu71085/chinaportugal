@@ -1,394 +1,298 @@
-const translations = {
-  zh: {
-    siteTitle: '中葡文明交流互鉴合作研究中心',
-    logoLine1: '中葡文明交流互鉴',
-    navAbout: '中心简介',
-    navDirectors: '中心主任',
-    navResearch: '研究项目',
-    navEvents: '活动报道',
-    navContact: '联系我们',
-    heroEyebrow: '中国人民大学 × 科英布拉大学',
-    heroLine1: '中葡文明',
-    heroLine2: '交流互鉴',
-    heroLine3: '合作研究中心',
-    heroSub: 'Centro de Cooperação China-Portugal para o Intercâmbio e Aprendizagem Mútua entre Civilizações',
-    heroCta: '探索中心',
-    collage1: '以文明之名',
-    collage2: '跨越山海',
-    collage3: '交流互鉴',
-    collage4: '美美与共',
-    cardOcean: '蓝色经济',
-    cardForum: '中葡论坛',
-    aboutLabel: '01 / 中心简介',
-    aboutTitle: '在对话中，彼此照见',
-    aboutBody1: '2026 年 4 月 8 日，中国人民大学与葡萄牙科英布拉大学在科英布拉共同成立中葡文明交流互鉴合作研究中心，中心依托中国人民大学艺术学院建设。',
-    aboutBody2: '中心致力于建成中葡文明交流互鉴高水平研究平台、服务国家对葡语国家合作与“一带一路”建设的重要智库平台，以及“北京—澳门—科英布拉”三方高端人文交流平台和中葡青年人才培养基地。',
-    statFounded: '成立于科英布拉',
-    statCities: '北京 · 澳门 · 科英布拉',
-    statFields: '核心研究方向',
-    directorsLabel: '02 / 中心主任',
-    directorsTitle: '双主任 · 双中心',
-    directorCnName: '中方主任',
-    directorCnOrg: '中国人民大学',
-    directorCnDesc: '负责中心整体战略规划、中方研究团队建设与国内学术资源统筹。',
-    directorPtName: '葡方主任',
-    directorPtOrg: '科英布拉大学',
-    directorPtDesc: '负责葡方学术网络、欧洲及葡语国家合作事务与联合研究推进。',
-    researchLabel: '03 / 研究团队与项目',
-    researchTitle: '四个方向，一条航线',
-    r1Title: '葡语国家数字人文与艺术合作',
-    r1Desc: '以数字技术整理与阐释中葡艺术遗产，推动影像、视觉艺术与设计领域的联合研究与创作。',
-    r2Title: '中葡蓝色经济与海洋合作',
-    r2Desc: '立足海洋文明的共同经验，研究海洋治理、港口合作与可持续发展的中葡路径。',
-    r3Title: '涉外法治与区域治理合作',
-    r3Desc: '聚焦中国与葡语国家合作中的法治议题，服务区域治理与国际交流机制建设。',
-    r4Title: '文化遗产保护合作',
-    r4Desc: '围绕外销瓷、瓷板画、岩画等跨文明遗产，开展保护、修复与比较研究。',
-    eventsLabel: '04 / 活动报道',
-    eventsTitle: '近期活动',
-    e1Desc: '六位中葡学者围绕影像艺术、岩画、热带主义、文学经典、思想史与语言文化，展开跨文明对话。',
-    e1Title: '“中葡文明交流与互鉴”学术研讨会',
-    e1Place: '中国人民大学艺术学院 530',
-    e2Desc: '中国人民大学与科英布拉大学在科英布拉共同成立中葡文明交流互鉴合作研究中心。',
-    e2Title: '中心在科英布拉成立',
-    e2Place: '科英布拉 · 葡萄牙',
-    e3Date: '即将推出',
-    e3Desc: '中葡文明研究论坛、中葡艺术节、中葡青年领袖营——中心标志性品牌活动陆续启动。',
-    e3Title: '中心品牌活动',
-    e3Place: '北京 · 澳门 · 科英布拉',
-    eventsMore: '查看全部报道',
-    contactLabel: '05 / 联系我们',
-    contactLine1: '携手对话',
-    contactLine2: '共鉴文明',
-    contactCn1: '中国人民大学艺术学院',
-    contactCn2: '北京市海淀区中关村大街 59 号',
-    contactPt1: '科英布拉大学',
-    contactPt2: '葡萄牙 · 科英布拉',
-    footerName: '中国人民大学—科英布拉大学中葡文明交流互鉴合作研究中心',
-    credits: '图片来源 Wikimedia Commons：'
-  },
-  en: {
-    siteTitle: 'Sino-Portuguese Center for Civilizational Exchange and Mutual Learning',
-    logoLine1: 'Sino-Portuguese Center',
-    navAbout: 'About',
-    navDirectors: 'Directors',
-    navResearch: 'Research',
-    navEvents: 'Events',
-    navContact: 'Contact',
-    heroEyebrow: 'Renmin University of China × University of Coimbra',
-    heroLine1: 'Sino-Portuguese',
-    heroLine2: 'Civilizations',
-    heroLine3: 'in Dialogue',
-    heroSub: 'Centro de Cooperação China-Portugal para o Intercâmbio e Aprendizagem Mútua entre Civilizações',
-    heroCta: 'Explore',
-    collage1: 'Civilizations',
-    collage2: 'Across',
-    collage3: 'the Oceans',
-    collage4: 'in Dialogue',
-    cardOcean: 'Blue Economy',
-    cardForum: 'Forum',
-    aboutLabel: '01 / About',
-    aboutTitle: 'Seeing ourselves in each other',
-    aboutBody1: 'On 8 April 2026, Renmin University of China and the University of Coimbra jointly founded the Sino-Portuguese Center in Coimbra, hosted by the RUC School of Arts.',
-    aboutBody2: 'The Center aims to become a leading research platform for China–Portugal civilizational exchange, a think tank serving cooperation with Portuguese-speaking countries and the Belt and Road, a Beijing–Macau–Coimbra platform for cultural exchange, and a training base for young Sino-Portuguese talent.',
-    statFounded: 'Founded in Coimbra',
-    statCities: 'Beijing · Macau · Coimbra',
-    statFields: 'Core research fields',
-    directorsLabel: '02 / Directors',
-    directorsTitle: 'Two Directors, One Center',
-    directorCnName: 'Chinese Co-Director',
-    directorCnOrg: 'Renmin University of China',
-    directorCnDesc: 'Leads overall strategy, the Chinese research team and domestic academic resources.',
-    directorPtName: 'Portuguese Co-Director',
-    directorPtOrg: 'University of Coimbra',
-    directorPtDesc: 'Leads the Portuguese academic network, European and Lusophone cooperation, and joint research.',
-    researchLabel: '03 / Research Teams & Projects',
-    researchTitle: 'Four Fields, One Voyage',
-    r1Title: 'Digital Humanities & Arts in Lusophone Countries',
-    r1Desc: 'Using digital methods to document and interpret Sino-Portuguese artistic heritage, with joint work in film, visual art and design.',
-    r2Title: 'Blue Economy & Maritime Cooperation',
-    r2Desc: 'Drawing on shared maritime histories to study ocean governance, port cooperation and sustainable development.',
-    r3Title: 'Foreign-related Rule of Law & Regional Governance',
-    r3Desc: 'Legal questions in China–Lusophone cooperation, supporting regional governance and exchange mechanisms.',
-    r4Title: 'Cultural Heritage Conservation',
-    r4Desc: 'Conservation, restoration and comparative study of shared heritage — export porcelain, azulejos and rock art.',
-    eventsLabel: '04 / Events',
-    eventsTitle: 'Recent Events',
-    e1Desc: 'Six scholars from China and Portugal in dialogue on film, rock art, tropicalism, literary classics, intellectual history and language.',
-    e1Title: 'Seminar on Sino-Portuguese Civilizational Exchange',
-    e1Place: 'School of Arts, Renmin University · Room 530',
-    e2Desc: 'Renmin University of China and the University of Coimbra jointly establish the Center in Coimbra.',
-    e2Title: 'The Center is founded in Coimbra',
-    e2Place: 'Coimbra · Portugal',
-    e3Date: 'Coming soon',
-    e3Desc: 'The Sino-Portuguese Civilization Forum, Arts Festival and Youth Leaders Camp — flagship programmes launching soon.',
-    e3Title: 'Flagship Programmes',
-    e3Place: 'Beijing · Macau · Coimbra',
-    eventsMore: 'All News',
-    contactLabel: '05 / Contact',
-    contactLine1: 'In Dialogue,',
-    contactLine2: 'Together',
-    contactCn1: 'School of Arts, Renmin University of China',
-    contactCn2: '59 Zhongguancun Street, Haidian, Beijing',
-    contactPt1: 'University of Coimbra',
-    contactPt2: 'Coimbra · Portugal',
-    footerName: 'RUC–UC Sino-Portuguese Center for Civilizational Exchange and Mutual Learning',
-    credits: 'Images via Wikimedia Commons:'
-  },
-  pt: {
-    siteTitle: 'Centro China-Portugal de Intercâmbio e Aprendizagem Mútua entre Civilizações',
-    logoLine1: 'Centro China-Portugal',
-    navAbout: 'Sobre',
-    navDirectors: 'Diretores',
-    navResearch: 'Investigação',
-    navEvents: 'Eventos',
-    navContact: 'Contacto',
-    heroEyebrow: 'Universidade Renmin da China × Universidade de Coimbra',
-    heroLine1: 'Civilizações',
-    heroLine2: 'China–Portugal',
-    heroLine3: 'em Diálogo',
-    heroSub: 'Sino-Portuguese Center for Civilizational Exchange and Mutual Learning · 中葡文明交流互鉴合作研究中心',
-    heroCta: 'Explorar',
-    collage1: 'Civilizações',
-    collage2: 'Além',
-    collage3: 'dos Mares',
-    collage4: 'em Diálogo',
-    cardOcean: 'Economia Azul',
-    cardForum: 'Fórum',
-    aboutLabel: '01 / Sobre',
-    aboutTitle: 'No diálogo, reconhecemo-nos',
-    aboutBody1: 'A 8 de abril de 2026, a Universidade Renmin da China e a Universidade de Coimbra fundaram em Coimbra o Centro de Cooperação China-Portugal, sediado na Escola de Artes da Renmin.',
-    aboutBody2: 'O Centro pretende ser uma plataforma de investigação de excelência, um think tank ao serviço da cooperação com os países de língua portuguesa e da Faixa e Rota, uma plataforma Pequim–Macau–Coimbra de intercâmbio cultural e um viveiro de jovens talentos.',
-    statFounded: 'Fundado em Coimbra',
-    statCities: 'Pequim · Macau · Coimbra',
-    statFields: 'Áreas de investigação',
-    directorsLabel: '02 / Diretores',
-    directorsTitle: 'Dois Diretores, Um Centro',
-    directorCnName: 'Codiretor Chinês',
-    directorCnOrg: 'Universidade Renmin da China',
-    directorCnDesc: 'Responsável pela estratégia geral, pela equipa chinesa e pelos recursos académicos nacionais.',
-    directorPtName: 'Codiretor Português',
-    directorPtOrg: 'Universidade de Coimbra',
-    directorPtDesc: 'Responsável pela rede académica portuguesa, pela cooperação europeia e lusófona e pela investigação conjunta.',
-    researchLabel: '03 / Equipas e Projetos',
-    researchTitle: 'Quatro Áreas, Uma Rota',
-    r1Title: 'Humanidades Digitais e Artes nos Países Lusófonos',
-    r1Desc: 'Métodos digitais para documentar e interpretar o património artístico sino-português, com trabalho conjunto em cinema, artes visuais e design.',
-    r2Title: 'Economia Azul e Cooperação Marítima',
-    r2Desc: 'A partir de histórias marítimas partilhadas, estudar a governação dos oceanos, a cooperação portuária e o desenvolvimento sustentável.',
-    r3Title: 'Estado de Direito e Governação Regional',
-    r3Desc: 'Questões jurídicas na cooperação China–países lusófonos, ao serviço da governação regional e dos mecanismos de intercâmbio.',
-    r4Title: 'Conservação do Património Cultural',
-    r4Desc: 'Conservação, restauro e estudo comparado de património partilhado — porcelana de exportação, azulejos e arte rupestre.',
-    eventsLabel: '04 / Eventos',
-    eventsTitle: 'Eventos Recentes',
-    e1Desc: 'Seis investigadores chineses e portugueses em diálogo sobre cinema, arte rupestre, tropicalismo, clássicos literários, história das ideias e língua.',
-    e1Title: 'Seminário «Intercâmbio e Aprendizagem Mútua China-Portugal»',
-    e1Place: 'Escola de Artes, Universidade Renmin · Sala 530',
-    e2Desc: 'A Universidade Renmin da China e a Universidade de Coimbra fundam o Centro em Coimbra.',
-    e2Title: 'Fundação do Centro em Coimbra',
-    e2Place: 'Coimbra · Portugal',
-    e3Date: 'Em breve',
-    e3Desc: 'Fórum de Estudos das Civilizações, Festival de Artes e Campo de Jovens Líderes China-Portugal.',
-    e3Title: 'Programas Emblemáticos',
-    e3Place: 'Pequim · Macau · Coimbra',
-    eventsMore: 'Todas as Notícias',
-    contactLabel: '05 / Contacto',
-    contactLine1: 'Em Diálogo,',
-    contactLine2: 'Juntos',
-    contactCn1: 'Escola de Artes, Universidade Renmin da China',
-    contactCn2: '59 Zhongguancun Street, Haidian, Pequim',
-    contactPt1: 'Universidade de Coimbra',
-    contactPt2: 'Coimbra · Portugal',
-    footerName: 'Centro de Cooperação China-Portugal para o Intercâmbio e Aprendizagem Mútua entre Civilizações',
-    credits: 'Imagens via Wikimedia Commons:'
-  }
-};
+/* RUC × UC Joint Research Center — shared behaviors */
+(function () {
+  "use strict";
 
-const $ = (s, c = document) => c.querySelector(s);
-const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
-const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  /* ---------- generative line art ---------- */
+  var C = { r: "#A6192E", g: "#1E5B45", au: "#B49A70", w: "#F6F2EA", b: "#263846" };
 
-const nav = $('#nav');
-const menuToggle = $('#menuToggle');
-const navMenu = $('#navMenu');
-const navLinks = $$('.nav-link');
-
-const heroMedia = $('.hero-media');
-const heroContent = $('.hero-content');
-const scrollCue = $('.scroll-cue');
-const collage = $('.collage');
-const collageHeadline = $('.collage-headline');
-const collageLines = $$('.cl');
-const cards = $$('.c-card');
-const parallaxImgs = $$('[data-parallax]');
-const marquee = $('.marquee');
-const marqueeTrack = $('.marquee-track');
-const spySections = ['about', 'directors', 'research', 'events'].map(id => document.getElementById(id));
-
-let vh = innerHeight;
-let lastY = scrollY;
-let ticking = false;
-let sectionTops = [];
-
-/* Sticky sections taller than the viewport stick at their bottom edge, so all content is seen before the next section covers them. */
-function setCurtainTops() {
-  $$('.curtain').forEach(el => {
-    el.style.top = Math.min(0, vh - el.offsetHeight) + 'px';
-  });
-}
-
-/* Sticky elements report their stuck position, so measure them in normal flow. */
-function staticTop(el) {
-  const { position, top: stickyTop } = el.style;
-  el.style.position = 'relative';
-  el.style.top = '0px';
-  const top = el.getBoundingClientRect().top + scrollY;
-  el.style.position = position;
-  el.style.top = stickyTop;
-  return top;
-}
-
-function measure() {
-  vh = innerHeight;
-  setCurtainTops();
-  sectionTops = spySections.map(staticTop);
-  update();
-}
-
-function update() {
-  ticking = false;
-  const y = scrollY;
-
-  nav.classList.toggle('scrolled', y > 40);
-  if (!navMenu.classList.contains('active')) {
-    nav.classList.toggle('hidden', y > lastY && y > vh * 0.9);
-  }
-  lastY = y;
-
-  let active = -1;
-  sectionTops.forEach((top, i) => { if (y + vh * 0.4 >= top) active = i; });
-  navLinks.forEach((link, i) => link.classList.toggle('active', i === active));
-
-  if (reduceMotion) return;
-
-  // Hero: image drifts down and zooms, copy rises and fades as the collage slides over
-  const hp = clamp(y / vh);
-  heroMedia.style.transform = `translate3d(0, ${hp * vh * 0.3}px, 0) scale(${1 + hp * 0.15})`;
-  heroContent.style.transform = `translate3d(0, ${hp * -140}px, 0)`;
-  heroContent.style.opacity = clamp(1 - hp * 1.3);
-  scrollCue.style.opacity = clamp(1 - hp * 4);
-
-  const cr = collage.getBoundingClientRect();
-  if (cr.bottom > 0 && cr.top < vh) {
-    const cp = clamp(-cr.top / (cr.height - vh));
-    collageHeadline.style.opacity = clamp((cr.bottom - vh * 0.25) / (vh * 0.75));
-    collageLines.forEach((line, i) => {
-      const dir = i % 2 ? 1 : -1;
-      line.style.transform = `translate3d(${dir * cp * 7}vw, 0, 0)`;
-    });
-    cards.forEach(card => {
-      const center = cr.top + card.offsetTop + card.offsetHeight / 2;
-      const ty = (center - vh / 2) * parseFloat(card.dataset.speed);
-      card.style.transform = `translate3d(0, ${ty}px, 0)`;
-    });
+  function ribbon(color, o) {
+    o = o || {};
+    var n = o.n || 26, w = o.w || 800, h = o.h || 600;
+    var y0 = o.y0 != null ? o.y0 : 90, spread = o.spread != null ? o.spread : 300;
+    var a1 = o.a1 != null ? o.a1 : -170, a2 = o.a2 != null ? o.a2 : 190, a3 = o.a3 != null ? o.a3 : -70;
+    var paths = "";
+    for (var i = 0; i < n; i++) {
+      var t = n === 1 ? 0 : i / (n - 1);
+      var y = y0 + spread * t;
+      var f = 0.72 + 0.55 * Math.sin(t * Math.PI);
+      var op = Math.min(0.95, (0.16 + 0.62 * Math.sin(t * Math.PI)) * (o.om || 1)).toFixed(2);
+      paths += '<path d="M -80 ' + y.toFixed(1) +
+        " C " + (w * 0.3).toFixed(0) + " " + (y + a1 * f).toFixed(1) +
+        " " + (w * 0.62).toFixed(0) + " " + (y + a2 * f).toFixed(1) +
+        " " + (w + 80) + " " + (y + a3 * f).toFixed(1) +
+        '" fill="none" stroke="' + color + '" stroke-width="' + (o.sw || 1.1) + '" opacity="' + op + '"/>';
+    }
+    return '<svg viewBox="0 0 ' + w + " " + h + '" preserveAspectRatio="' + (o.par || "xMidYMid slice") + '" xmlns="http://www.w3.org/2000/svg">' + paths + "</svg>";
   }
 
-  // Inner-image parallax, clamped to the image's overflow so no gaps appear
-  parallaxImgs.forEach(img => {
-    const box = img.parentElement;
-    const r = box.getBoundingClientRect();
-    if (r.bottom < -100 || r.top > vh + 100) return;
-    const room = (img.offsetHeight - box.offsetHeight) / 2;
-    const ty = clamp(-(r.top + r.height / 2 - vh / 2) * parseFloat(img.dataset.parallax), -room, room);
-    img.style.transform = `translate3d(0, ${ty}px, 0)`;
-  });
-
-  const mr = marquee.getBoundingClientRect();
-  if (mr.bottom > 0 && mr.top < vh) {
-    marqueeTrack.style.transform = `translate3d(${(mr.top - vh) * 0.6}px, 0, 0)`;
+  function fan(color, corner, o) {
+    o = o || {};
+    var w = o.w || 200, h = o.h || 110;
+    var cx = corner === "left" ? 0 : w, cy = h + 12;
+    var circles = "";
+    for (var r = o.r0 || 26; r < (o.rmax || 170); r += o.step || 9) {
+      var op = (0.75 - (r / (o.rmax || 170)) * 0.55).toFixed(2);
+      circles += '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="' + color + '" stroke-width="1" opacity="' + op + '"/>';
+    }
+    return '<svg viewBox="0 0 ' + w + " " + h + '" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">' + circles + "</svg>";
   }
-}
 
-function requestUpdate() {
-  if (!ticking) {
-    ticking = true;
-    requestAnimationFrame(update);
+  function eduArc() {
+    var lines = "";
+    for (var i = 0; i < 5; i++) {
+      var x = 18 + i * 13;
+      lines += '<path d="M ' + x + ' -10 C ' + (x + 46) + ' 110 ' + (x + 46) + ' 330 ' + x + ' 450" fill="none" stroke="#F6F2EA" stroke-width="1" opacity="' + (0.4 - i * 0.06).toFixed(2) + '"/>';
+    }
+    return '<svg viewBox="0 0 120 440" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' +
+      '<path d="M0,0 H72 C112,110 112,330 72,440 H0 Z" fill="' + C.r + '"/>' +
+      '<path d="M0,0 H40 C76,110 76,330 40,440 H0 Z" fill="' + C.r + '" opacity=".55"/>' + lines + "</svg>";
   }
-}
 
-function initReveal() {
-  if (reduceMotion) return;
-  const io = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('in');
-        io.unobserve(entry.target);
+  function footWave() {
+    var p = "";
+    for (var i = 0; i < 12; i++) {
+      var y = 18 + i * 5.5;
+      var col = i < 6 ? C.r : C.au;
+      p += '<path d="M0 ' + y + " C 360 " + (y - 26) + " 760 " + (y + 30) + " 1440 " + (y - 12) + '" fill="none" stroke="' + col + '" stroke-width="1" opacity="' + (0.5 - i * 0.03).toFixed(2) + '"/>';
+    }
+    return '<svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' + p + "</svg>";
+  }
+
+  function mountWaves() {
+    document.querySelectorAll("[data-wave]").forEach(function (el) {
+      if (el.dataset.mounted) return;
+      el.dataset.mounted = "1";
+      var k = el.getAttribute("data-wave");
+      if (k === "hero") {
+        el.innerHTML =
+          '<div class="w1" style="position:absolute;inset:-6% -4%;transform:rotate(-16deg)">' + ribbon(C.r, { n: 30, y0: 60, spread: 330, a1: -190, a2: 210, a3: -90 }) + "</div>" +
+          '<div class="w2" style="position:absolute;inset:16% -10% -16% -4%;transform:rotate(6deg)">' + ribbon(C.g, { n: 26, y0: 110, spread: 280, a1: 170, a2: -210, a3: 90, sw: 1.15, om: 1.4 }) + "</div>";
+      } else if (k === "ph") {
+        el.innerHTML =
+          '<div style="position:absolute;inset:-10%;transform:rotate(-12deg)">' + ribbon(C.r, { n: 18, y0: 40, spread: 200, sw: 1 }) + "</div>" +
+          '<div style="position:absolute;inset:24% -6% -16% 10%;transform:rotate(7deg)">' + ribbon(C.g, { n: 16, y0: 90, spread: 170, a1: 140, a2: -160, a3: 60, sw: 1.05, om: 1.35 }) + "</div>";
+      } else if (k === "fan-r") { el.innerHTML = fan(C.r, el.dataset.corner || "right"); }
+      else if (k === "fan-g") { el.innerHTML = fan(C.g, el.dataset.corner || "right"); }
+      else if (k === "fan-au") { el.innerHTML = fan(C.au, el.dataset.corner || "right"); }
+      else if (k === "fan-b") { el.innerHTML = fan(C.b, el.dataset.corner || "right"); }
+      else if (k === "mini-r") { el.innerHTML = ribbon(C.r, { n: 12, w: 400, h: 90, y0: 26, spread: 52, a1: -34, a2: 40, a3: -16, sw: 1, par: "none" }); }
+      else if (k === "mini-g") { el.innerHTML = ribbon(C.g, { n: 12, w: 400, h: 90, y0: 26, spread: 52, a1: 34, a2: -40, a3: 16, sw: 1, par: "none" }); }
+      else if (k === "mini-au") { el.innerHTML = ribbon(C.au, { n: 12, w: 400, h: 90, y0: 26, spread: 52, a1: -30, a2: 36, a3: -14, sw: 1, par: "none" }); }
+      else if (k === "mini-b") { el.innerHTML = ribbon(C.b, { n: 12, w: 400, h: 90, y0: 26, spread: 52, a1: 30, a2: -36, a3: 14, sw: 1, par: "none" }); }
+      else if (k === "edu-arc") { el.innerHTML = eduArc(); }
+      else if (k === "foot") { el.innerHTML = footWave(); }
+      else if (k === "cta") {
+        el.innerHTML = '<div style="position:absolute;inset:-40% -10%;transform:rotate(-8deg)">' + ribbon("#FFFFFF", { n: 22, y0: 140, spread: 300, sw: 1 }) + "</div>";
       }
     });
-  }, { threshold: 0.08, rootMargin: '0px 0px 72px 0px' });
-  $$('.reveal, .media').forEach(el => io.observe(el));
-}
+  }
 
-function closeMenu() {
-  menuToggle.classList.remove('active');
-  navMenu.classList.remove('active');
-  document.body.style.overflow = '';
-}
+  /* ---------- i18n ---------- */
+  var LANGS = ["en", "pt", "zh"];
+  var HTML_LANG = { en: "en", pt: "pt", zh: "zh-CN" };
 
-function initMenu() {
-  menuToggle.addEventListener('click', () => {
-    const open = !navMenu.classList.contains('active');
-    menuToggle.classList.toggle('active', open);
-    navMenu.classList.toggle('active', open);
-    document.body.style.overflow = open ? 'hidden' : '';
-    nav.classList.remove('hidden');
-  });
-}
+  function getLang() {
+    var q = new URLSearchParams(location.search).get("lang");
+    if (q && LANGS.indexOf(q) >= 0) return q;
+    var s = null;
+    try { s = localStorage.getItem("cp-lang"); } catch (e) {}
+    if (s && LANGS.indexOf(s) >= 0) return s;
+    return "en";
+  }
 
-function initAnchors() {
-  $$('a[href^="#"]').forEach(a => {
-    a.addEventListener('click', e => {
-      const id = a.getAttribute('href').slice(1);
-      const target = id ? document.getElementById(id) : null;
-      if (!target) return;
-      e.preventDefault();
-      closeMenu();
-      scrollTo({ top: id === 'top' ? 0 : staticTop(target), behavior: reduceMotion ? 'auto' : 'smooth' });
+  function applyLang(lang) {
+    var dict = (window.I18N && window.I18N[lang]) || {};
+    document.documentElement.lang = HTML_LANG[lang];
+    document.querySelectorAll("[data-i18n]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (dict[k] != null) el.innerHTML = dict[k];
     });
+    document.querySelectorAll("[data-i18n-alt]").forEach(function (el) {
+      var k = el.getAttribute("data-i18n-alt");
+      if (dict[k] != null) el.setAttribute("alt", dict[k]);
+    });
+    var tk = document.body.getAttribute("data-titlekey");
+    if (tk && dict[tk]) document.title = dict[tk];
+    document.querySelectorAll(".langs button[data-lang]").forEach(function (b) {
+      b.classList.toggle("on", b.getAttribute("data-lang") === lang);
+    });
+    try { localStorage.setItem("cp-lang", lang); } catch (e) {}
+    document.dispatchEvent(new CustomEvent("langchange", { detail: { lang: lang } }));
+  }
+
+  function initLangs() {
+    document.querySelectorAll(".langs button[data-lang]").forEach(function (b) {
+      b.addEventListener("click", function () { applyLang(b.getAttribute("data-lang")); });
+    });
+    applyLang(getLang());
+  }
+
+  /* ---------- header / nav ---------- */
+  function initHeader() {
+    var head = document.querySelector(".site-head");
+    var onScroll = function () { head.classList.toggle("scrolled", window.scrollY > 24); };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    var syncHead = function () {
+      var tb = head.querySelector(".topbar"), nr = head.querySelector(".navrow");
+      var nrh = nr ? nr.offsetHeight : 0;
+      document.documentElement.style.setProperty("--head-h", ((tb ? tb.scrollHeight : 0) + nrh + 1) + "px");
+      document.documentElement.style.setProperty("--head-h-s", (nrh + 1) + "px");
+    };
+    var headRaf = 0;
+    window.addEventListener("resize", function () { cancelAnimationFrame(headRaf); headRaf = requestAnimationFrame(syncHead); });
+    document.addEventListener("langchange", syncHead);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncHead);
+    syncHead();
+
+    var page = document.body.getAttribute("data-page");
+    document.querySelectorAll("[data-nav]").forEach(function (a) {
+      a.classList.toggle("on", a.getAttribute("data-nav") === page);
+    });
+
+    var burger = document.querySelector(".burger");
+    var panel = document.querySelector(".mobile-panel");
+    if (burger && panel) {
+      burger.addEventListener("click", function () {
+        var open = panel.classList.toggle("open");
+        burger.classList.toggle("open", open);
+        burger.setAttribute("aria-expanded", open ? "true" : "false");
+        document.body.style.overflow = open ? "hidden" : "";
+      });
+      panel.querySelectorAll("a").forEach(function (a) {
+        a.addEventListener("click", function () {
+          panel.classList.remove("open");
+          burger.classList.remove("open");
+          document.body.style.overflow = "";
+        });
+      });
+    }
+  }
+
+  /* ---------- reveal on scroll ---------- */
+  function initReveal() {
+    if (!("IntersectionObserver" in window)) {
+      document.querySelectorAll(".rv").forEach(function (el) { el.classList.add("on"); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("on"); io.unobserve(en.target); }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
+    document.querySelectorAll(".rv").forEach(function (el) { io.observe(el); });
+  }
+
+  /* ---------- gentle hero parallax ---------- */
+  function initParallax() {
+    var art = document.querySelector(".hero-art");
+    if (!art || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var ticking = false;
+    window.addEventListener("scroll", function () {
+      if (ticking) return;
+      ticking = true;
+      requestAnimationFrame(function () {
+        var y = Math.min(window.scrollY, 700);
+        art.style.transform = "translateY(" + (y * 0.12).toFixed(1) + "px)";
+        ticking = false;
+      });
+    }, { passive: true });
+  }
+
+  /* ---------- news articles ---------- */
+  function initArticles() {
+    document.querySelectorAll(".article").forEach(function (art) {
+      var head = art.querySelector(".article-head");
+      var btn = art.querySelector(".article-toggle");
+      if (!head) return;
+      var toggle = function () {
+        var open = art.classList.toggle("open");
+        if (btn) btn.setAttribute("aria-expanded", open ? "true" : "false");
+      };
+      head.addEventListener("click", function (e) {
+        if (e.target.closest("a")) return;
+        toggle();
+      });
+      head.addEventListener("keydown", function (e) {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); }
+      });
+    });
+
+    var btns = document.querySelectorAll(".fbtn[data-f]");
+    if (btns.length) {
+      btns.forEach(function (b) {
+        b.addEventListener("click", function () {
+          btns.forEach(function (x) { x.classList.toggle("on", x === b); });
+          var f = b.getAttribute("data-f");
+          document.querySelectorAll(".article[data-cat]").forEach(function (a) {
+            var show = f === "all" || a.getAttribute("data-cat") === f;
+            a.style.display = show ? "" : "none";
+          });
+        });
+      });
+    }
+  }
+
+  /* ---------- education scrollspy ---------- */
+  function initSpy() {
+    var links = document.querySelectorAll(".edu-side a[href^='#']");
+    if (!links.length || !("IntersectionObserver" in window)) return;
+    var map = {};
+    links.forEach(function (a) { map[a.getAttribute("href").slice(1)] = a; });
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          links.forEach(function (a) { a.classList.remove("on"); });
+          var a = map[en.target.id];
+          if (a) a.classList.add("on");
+        }
+      });
+    }, { rootMargin: "-30% 0px -60% 0px" });
+    Object.keys(map).forEach(function (id) {
+      var s = document.getElementById(id);
+      if (s) spy.observe(s);
+    });
+  }
+
+  /* ---------- scholarship deadline countdown ---------- */
+  function initCountdown() {
+    var el = document.getElementById("countdown");
+    if (!el) return;
+    var deadline = new Date(el.getAttribute("data-deadline")).getTime();
+    var cells = {
+      d: el.querySelector("[data-cd='d']"),
+      h: el.querySelector("[data-cd='h']"),
+      m: el.querySelector("[data-cd='m']"),
+      s: el.querySelector("[data-cd='s']")
+    };
+    var pad = function (n) { return String(n).padStart(2, "0"); };
+    var tick = function () {
+      var diff = Math.max(0, deadline - Date.now());
+      var d = Math.floor(diff / 86400000);
+      var h = Math.floor(diff / 3600000) % 24;
+      var m = Math.floor(diff / 60000) % 60;
+      var s = Math.floor(diff / 1000) % 60;
+      if (cells.d) cells.d.textContent = d;
+      if (cells.h) cells.h.textContent = pad(h);
+      if (cells.m) cells.m.textContent = pad(m);
+      if (cells.s) cells.s.textContent = pad(s);
+    };
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  /* ---------- boot ---------- */
+  document.addEventListener("DOMContentLoaded", function () {
+    mountWaves();
+    initLangs();
+    initHeader();
+    initReveal();
+    initParallax();
+    initArticles();
+    initSpy();
+    initCountdown();
+    var y = document.querySelector("[data-year]");
+    if (y) y.textContent = new Date().getFullYear();
   });
-}
-
-function setLanguage(lang) {
-  const t = translations[lang];
-  if (!t) return;
-  document.documentElement.lang = lang === 'zh' ? 'zh-CN' : lang;
-  $$('[data-i18n]').forEach(el => {
-    const value = t[el.dataset.i18n];
-    if (value === undefined) return;
-    if (el.tagName === 'TITLE') document.title = value;
-    else el.textContent = value;
-  });
-  $$('.lang-btn').forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
-  localStorage.setItem('lang', lang);
-  requestAnimationFrame(measure);
-}
-
-function initLanguage() {
-  $$('.lang-btn').forEach(btn => btn.addEventListener('click', () => setLanguage(btn.dataset.lang)));
-  const saved = localStorage.getItem('lang');
-  if (saved && saved !== 'zh') setLanguage(saved);
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-  initMenu();
-  initAnchors();
-  initLanguage();
-  initReveal();
-  measure();
-  addEventListener('scroll', requestUpdate, { passive: true });
-  addEventListener('resize', measure);
-  addEventListener('load', measure);
-  new ResizeObserver(() => requestAnimationFrame(measure)).observe($('main'));
-});
+})();
