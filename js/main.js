@@ -282,6 +282,34 @@
     setInterval(tick, 1000);
   }
 
+  /* ---------- portal stat count-up ---------- */
+  function initCountup() {
+    var els = document.querySelectorAll("[data-countup]");
+    if (!els.length) return;
+    var fmt = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ","); };
+    var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    var run = function (el) {
+      var target = parseInt(el.getAttribute("data-countup"), 10) || 0;
+      if (reduced || !("requestAnimationFrame" in window)) { el.textContent = fmt(target); return; }
+      var t0 = null;
+      var step = function (ts) {
+        if (t0 === null) t0 = ts;
+        var p = Math.min(1, (ts - t0) / 1400);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(Math.round(target * eased));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      requestAnimationFrame(step);
+    };
+    if (!("IntersectionObserver" in window)) { els.forEach(run); return; }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { io.unobserve(en.target); run(en.target); }
+      });
+    }, { threshold: 0.4 });
+    els.forEach(function (el) { io.observe(el); });
+  }
+
   /* ---------- boot ---------- */
   document.addEventListener("DOMContentLoaded", function () {
     mountWaves();
@@ -292,6 +320,7 @@
     initArticles();
     initSpy();
     initCountdown();
+    initCountup();
     var y = document.querySelector("[data-year]");
     if (y) y.textContent = new Date().getFullYear();
   });
