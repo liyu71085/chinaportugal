@@ -3,7 +3,7 @@
   "use strict";
 
   /* ---------- generative line art ---------- */
-  var C = { r: "#A6192E", g: "#1E5B45", au: "#B49A70", w: "#F6F2EA", b: "#263846" };
+  var C = { r: "#AE0B2A", g: "#41695B", au: "#B49A70", w: "#F6F2EA", b: "#263846", rs: "#C74E63" };
 
   function ribbon(color, o) {
     o = o || {};
@@ -52,7 +52,7 @@
     var p = "";
     for (var i = 0; i < 12; i++) {
       var y = 18 + i * 5.5;
-      var col = i < 6 ? C.r : C.au;
+      var col = i < 7 ? C.au : C.rs;
       p += '<path d="M0 ' + y + " C 360 " + (y - 26) + " 760 " + (y + 30) + " 1440 " + (y - 12) + '" fill="none" stroke="' + col + '" stroke-width="1" opacity="' + (0.5 - i * 0.03).toFixed(2) + '"/>';
     }
     return '<svg viewBox="0 0 1440 90" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">' + p + "</svg>";
@@ -65,12 +65,12 @@
       var k = el.getAttribute("data-wave");
       if (k === "hero") {
         el.innerHTML =
-          '<div class="w1" style="position:absolute;inset:-6% -4%;transform:rotate(-16deg)">' + ribbon(C.r, { n: 30, y0: 60, spread: 330, a1: -190, a2: 210, a3: -90 }) + "</div>" +
-          '<div class="w2" style="position:absolute;inset:16% -10% -16% -4%;transform:rotate(6deg)">' + ribbon(C.g, { n: 26, y0: 110, spread: 280, a1: 170, a2: -210, a3: 90, sw: 1.15, om: 1.4 }) + "</div>";
+          '<div class="w1" style="position:absolute;inset:-6% -4%;transform:rotate(-16deg)">' + ribbon(C.r, { n: 34, y0: 60, spread: 330, a1: -190, a2: 210, a3: -90, om: 1.1 }) + "</div>" +
+          '<div class="w2" style="position:absolute;inset:16% -10% -16% -4%;transform:rotate(6deg)">' + ribbon(C.g, { n: 20, y0: 110, spread: 280, a1: 170, a2: -210, a3: 90, sw: 1.15, om: 1.05 }) + "</div>";
       } else if (k === "ph") {
         el.innerHTML =
-          '<div style="position:absolute;inset:-10%;transform:rotate(-12deg)">' + ribbon(C.r, { n: 18, y0: 40, spread: 200, sw: 1 }) + "</div>" +
-          '<div style="position:absolute;inset:24% -6% -16% 10%;transform:rotate(7deg)">' + ribbon(C.g, { n: 16, y0: 90, spread: 170, a1: 140, a2: -160, a3: 60, sw: 1.05, om: 1.35 }) + "</div>";
+          '<div style="position:absolute;inset:-10%;transform:rotate(-12deg)">' + ribbon(C.r, { n: 20, y0: 40, spread: 200, sw: 1 }) + "</div>" +
+          '<div style="position:absolute;inset:24% -6% -16% 10%;transform:rotate(7deg)">' + ribbon(C.g, { n: 12, y0: 90, spread: 170, a1: 140, a2: -160, a3: 60, sw: 1.05, om: 1.05 }) + "</div>";
       } else if (k === "fan-r") { el.innerHTML = fan(C.r, el.dataset.corner || "right"); }
       else if (k === "fan-g") { el.innerHTML = fan(C.g, el.dataset.corner || "right"); }
       else if (k === "fan-au") { el.innerHTML = fan(C.au, el.dataset.corner || "right"); }
