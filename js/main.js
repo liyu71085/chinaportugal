@@ -187,14 +187,21 @@
   /* ---------- gentle hero parallax ---------- */
   function initParallax() {
     var art = document.querySelector(".hero-art");
-    if (!art || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    var drifts = [].slice.call(document.querySelectorAll("[data-drift]"));
+    if ((!art && !drifts.length) || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
     var ticking = false;
     window.addEventListener("scroll", function () {
       if (ticking) return;
       ticking = true;
       requestAnimationFrame(function () {
         var y = Math.min(window.scrollY, 700);
-        art.style.transform = "translateY(" + (y * 0.12).toFixed(1) + "px)";
+        if (art) art.style.transform = "translateY(" + (y * 0.12).toFixed(1) + "px)";
+        drifts.forEach(function (el) {
+          var host = el.parentElement.getBoundingClientRect();
+          var p = Math.max(0, -host.top);
+          var c = parseFloat(el.getAttribute("data-drift")) || 0;
+          el.style.transform = "translateY(" + Math.min(p * c, 180).toFixed(1) + "px)";
+        });
         ticking = false;
       });
     }, { passive: true });
